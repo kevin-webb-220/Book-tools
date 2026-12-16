@@ -27,9 +27,9 @@ console.log(bookStats('Hello, reader!', 250));
 
 | Metric | Rule |
 | --- | --- |
-| Words | Unicode letter/number runs; internal apostrophes stay together |
+| Words | Unicode letter/number runs with attached combining marks; internal apostrophes stay together |
 | Characters | Unicode code points, including whitespace |
 | Paragraphs | Nonempty text blocks separated by blank lines |
 | Reading minutes | Words divided by the positive reading rate, rounded up |
 
-The default rate is 250 words per minute. Empty text has zero minutes. Word counting is heuristic, not language-aware segmentation. Characters are code points, not displayed graphemes.
+The default rate is 250 words per minute. Empty text has zero minutes. Word counting is heuristic, not language-aware segmentation. Standalone combining marks do not count as words. Characters are code points, not displayed graphemes.

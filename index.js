@@ -10,7 +10,7 @@ function bookStats(text, wordsPerMinute = 250) {
     throw new RangeError('wordsPerMinute must be positive and finite');
   }
 
-  const words = (text.match(/[\p{L}\p{N}]+(?:['’][\p{L}\p{N}]+)*/gu) || []).length;
+  const words = (text.match(/[\p{L}\p{N}][\p{L}\p{N}\p{M}]*(?:['’][\p{L}\p{N}][\p{L}\p{N}\p{M}]*)*/gu) || []).length;
   const trimmed = text.trim();
   return {
     words,
